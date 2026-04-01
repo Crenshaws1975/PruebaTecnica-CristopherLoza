@@ -1,0 +1,44 @@
+<h3>Registro y Mantenimiento de Peliculas</h3>
+<form (ngSubmit)="guardarPelicula()" class="mb-5">
+   <div class="mb-3">
+      <label class="form-label">Nombre</label>
+      <input type="text" class="form-control" [(ngModel)]="peliculaModel.nombre" name="nombre" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Duración (minutos)</label>
+      <input type="number" class="form-control" [(ngModel)]="peliculaModel.duracion" name="duracion" required>
+    </div>
+
+    <button type="submit" class="btn btn-success">{{ isEdit ? 'Actualizar' : 'Guardar' }}</button>
+    <button type="button" class="btn btn-secondary ms-2" (click)="LimpiarFormulario()">Cancelar</button>
+</form>
+
+
+
+<div>
+
+  <table class="table table-striped mt-3">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Duración</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let peli of peliculas">
+        <td>{{ peli.id_pelicula }}</td>
+        <td>{{ peli.nombre }}</td>
+        <td>{{ peli.duracion }} min</td>
+        <td>{{ peli.estado ? 'Activo' : 'Inactivo' }}</td>
+        <td>
+          <button class="btn btn-sm btn-primary me-1" (click)="editarPelicula(peli)" [disabled]="!peli.estado">Editar</button>
+          <button class="btn btn-sm btn-danger" (click)="eliminarPelicula(peli)" [disabled]="!peli.estado">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

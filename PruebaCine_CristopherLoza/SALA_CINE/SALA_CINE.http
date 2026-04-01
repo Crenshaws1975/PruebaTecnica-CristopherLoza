@@ -1,0 +1,6 @@
+@SALA_CINE_HostAddress = http://localhost:5098
+
+GET {{SALA_CINE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,56 @@
+<div class="login-container">
+  <div class="login-card glass-card">
+    <div class="text-center mb-4">
+      <div class="logo mb-3">
+        <i class="bi bi-film"></i>
+      </div>
+      <h2 class="app-title">Cine App</h2>
+      <p>
+  Inicia sesión para continuar
+</p>
+    </div>
+
+    <form (ngSubmit)="login()">
+      <div class="mb-3">
+        <label for="usuario" class="form-label">Usuario</label>
+        <input
+          type="text"
+          id="usuario"
+          class="form-control form-control-lg"
+          [(ngModel)]="usuario"
+          name="usuario"
+          placeholder="Ingresa tu usuario"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">Contraseña</label>
+        <input
+          type="password"
+          id="password"
+          class="form-control form-control-lg"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="Ingresa tu contraseña"
+          required
+        />
+      </div>
+
+      <div *ngIf="mensaje" class="alert alert-danger py-2 text-center">
+        {{ mensaje }}
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg w-100 mt-3">
+        Ingresar
+      </button>
+    </form>
+
+   <div class="text-center mt-4">
+  <small class="text-muted" style="font-size: 0.95rem;">
+    Usuario prueba: <strong class="text-primary">admin</strong> |
+    Contraseña: <strong class="text-primary">1234</strong>
+  </small>
+</div>
+  </div>
+</div>

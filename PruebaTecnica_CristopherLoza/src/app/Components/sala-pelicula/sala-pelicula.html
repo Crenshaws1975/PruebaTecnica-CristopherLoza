@@ -1,0 +1,65 @@
+<div class="container mt-5">
+  <h2 class="mb-4">{{ isEdit ? 'Editar Asignación' : 'Asignación de Funciones de Cine' }}</h2>
+
+  <form (ngSubmit)="guardarAsignacion()" class="mb-5">
+    <div class="mb-3">
+      <label class="form-label">Película</label>
+      <select class="form-select" [(ngModel)]="asignacionModel.id_pelicula" name="id_pelicula" required>
+        <option value="" disabled>Seleccione una película</option>
+        <option *ngFor="let peli of peliculas" [value]="peli.id_pelicula">{{ peli.nombre }}</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Sala de Cine</label>
+      <select class="form-select" [(ngModel)]="asignacionModel.id_sala" name="id_sala" required>
+        <option value="" disabled>Seleccione una sala</option>
+        <option *ngFor="let sala of salas" [value]="sala.id_sala">{{ sala.nombre }}</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Fecha Publicación</label>
+      <input type="date" class="form-control" [(ngModel)]="asignacionModel.fecha_publicacion" name="fecha_publicacion" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Fecha Fin</label>
+      <input type="date" class="form-control" [(ngModel)]="asignacionModel.fecha_fin" name="fecha_fin" required>
+    </div>
+
+    <button type="submit" class="btn btn-success">{{ isEdit ? 'Actualizar' : 'Guardar' }}</button>
+    <button type="button" class="btn btn-secondary ms-2" (click)="LimpiarFormulario()">Cancelar</button>
+  </form>
+
+  <h3>Asignaciones Existentes</h3>
+  <table class="table table-striped mt-3">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Película</th>
+        <th>Sala</th>
+        <th>Fecha Publicación</th>
+        <th>Fecha Fin</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let asig of asignaciones">
+        <td>{{ asig.id_pelicula_sala }}</td>
+<td>{{ getPeliculaNombre(asig.id_pelicula) }}</td>
+<td>{{ getSalaNombre(asig.id_sala) }}</td>
+
+        <td>{{ asig.fecha_publicacion }}</td>
+        <td>{{ asig.fecha_fin }}</td>
+        <td>{{ asig.estado ? 'Activo' : 'Inactivo' }}</td>
+        <td>
+          <button class="btn btn-sm btn-primary me-1" (click)="editarAsignacion(asig)" [disabled]="!asig.estado">Editar</button>
+          <button class="btn btn-sm btn-danger" (click)="eliminarAsignacion(asig)" [disabled]="!asig.estado">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+

@@ -1,0 +1,223 @@
+{
+  "info": {
+    "_postman_id": "196aa56d-d8b7-438c-a3ae-d712f57615c5",
+    "name": "PruebasAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53656039",
+    "_collection_link": "https://go.postman.co/collection/53656039-196aa56d-d8b7-438c-a3ae-d712f57615c5?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "METODO GET",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5098/api/peliculas/buscar-por-nombre?nombre=Matrix",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5098",
+          "path": [
+            "api",
+            "peliculas",
+            "buscar-por-nombre"
+          ],
+          "query": [
+            {
+              "key": "nombre",
+              "value": "Matrix"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar por nombre",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5098/api/peliculas/buscar-por-nombre?nombre=Matrix",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5098",
+          "path": [
+            "api",
+            "peliculas",
+            "buscar-por-nombre"
+          ],
+          "query": [
+            {
+              "key": "nombre",
+              "value": "Matrix"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar por Fecha publicacion",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5098/api/peliculas/buscar-por-fecha?fecha=2026-04-01",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5098",
+          "path": [
+            "api",
+            "peliculas",
+            "buscar-por-fecha"
+          ],
+          "query": [
+            {
+              "key": "fecha",
+              "value": "2026-04-01"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar por nombre de sala",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Menos 3 Peliculas",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "3 a 5 Peliculas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5098/api/peliculas/sala-con-3a5-peliculas?nombre=Sala%202",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5098",
+          "path": [
+            "api",
+            "peliculas",
+            "sala-con-3a5-peliculas"
+          ],
+          "query": [
+            {
+              "key": "nombre",
+              "value": "Sala%202"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Mas de 5 Peliculas",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "METODO POST",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Godzilla\",\r\n  \"duracion\": 206,\r\n  \"estado\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5098/api/peliculas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5098",
+          "path": [
+            "api",
+            "peliculas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "METODO PUT",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id_pelicula\": 5,\r\n  \"nombre\": \"Batman Return II\",\r\n  \"duracion\": 125,\r\n  \"estado\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5098/api/peliculas/5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5098",
+          "path": [
+            "api",
+            "peliculas",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "METODO DELETE",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5098/api/peliculas/16",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5098",
+          "path": [
+            "api",
+            "peliculas",
+            "16"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

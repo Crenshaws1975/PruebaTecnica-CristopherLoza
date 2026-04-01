@@ -1,0 +1,14 @@
+<nav *ngIf="mostrarNavbar">
+  <a routerLink="/dashboard" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Dashboard</a>
+  <a routerLink="/peliculascrud" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Peliculas</a>
+  <a routerLink="/salas" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Salas</a>
+  <a routerLink="/sala_pelicula" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Funcion</a>
+
+
+  <div class="nav-right">
+    <span class="username">Hola {{ username }}</span>
+    <button class="btn-logout" (click)="logout()">
+      Cerrar Sesión
+    </button>
+  </div>
+</nav>

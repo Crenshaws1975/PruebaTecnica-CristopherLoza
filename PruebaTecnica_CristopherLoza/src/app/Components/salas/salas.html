@@ -1,0 +1,72 @@
+<div class="container mt-5">
+<h2 class="mb-4">{{ isEdit ? 'Editar Sala' : 'Registro y Mantenimiento de Salas' }}</h2>
+
+  <form (ngSubmit)="guardarSalas()" class="mb-5">
+
+    <div class="mb-3">
+      <label class="form-label">Nombre de la Sala</label>
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Ingrese nombre"
+        [(ngModel)]="ModelSala.nombre"
+        name="nombre"
+        required>
+    </div>
+
+    <div class="form-check mb-3">
+      <input
+        class="form-check-input"
+        type="checkbox"
+        [(ngModel)]="ModelSala.estado"
+        name="estado">
+      <label class="form-check-label">Activa</label>
+    </div>
+
+    <button type="submit" class="btn btn-success">
+      {{ isEdit ? 'Actualizar' : 'Guardar' }}
+    </button>
+
+    <button type="button" class="btn btn-secondary ms-2" (click)="LimpiarFormulario()">
+      Cancelar
+    </button>
+
+  </form>
+
+  <h3>Salas Existentes</h3>
+
+  <table class="table table-striped mt-3">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let sala of salas">
+        <td>{{ sala.id_sala }}</td>
+        <td>{{ sala.nombre }}</td>
+        <td>{{ sala.estado ? 'Activo' : 'Inactivo' }}</td>
+
+        <td>
+          <button
+            class="btn btn-sm btn-primary me-1"
+            (click)="editarSala(sala)"
+            [disabled]="!sala.estado">
+            Editar
+          </button>
+          <button
+            class="btn btn-sm btn-danger"
+            (click)="eliminarSala(sala)"
+            [disabled]="!sala.estado">
+            Eliminar
+          </button>
+        </td>
+
+      </tr>
+    </tbody>
+  </table>
+</div>

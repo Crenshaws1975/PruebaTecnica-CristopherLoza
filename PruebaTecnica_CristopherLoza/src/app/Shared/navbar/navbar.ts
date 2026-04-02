@@ -13,15 +13,13 @@ import { filter } from 'rxjs/operators';
 export class Navbar implements OnInit {
 
   mostrarNavbar = true;
-  username: string = '';     // ← Aquí declaramos la propiedad
+  username: string = '';
 
   constructor(private router: Router) {}
 
   ngOnInit() {
-    // Obtener el nombre del usuario guardado en el login
     this.username = localStorage.getItem('username') || 'Usuario';
 
-    // Controlar cuándo mostrar el navbar
     this.router.events.pipe(
       filter(event => event instanceof NavigationEnd)
     ).subscribe((event: NavigationEnd) => {
@@ -31,6 +29,6 @@ export class Navbar implements OnInit {
 
   logout() {
     localStorage.removeItem('username');
-    this.router.navigate(['/']);   // Volver al login
+    this.router.navigate(['/']);   // Para volver al login le puse :)
   }
 }

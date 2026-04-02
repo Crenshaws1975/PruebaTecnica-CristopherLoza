@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "tzrmMKOx25s=",
+  "dgSpecHash": "ii+I941DKfc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\lcris\\source\\repos\\PruebaCine_CristopherLoza\\SALA_CINE\\SALA_CINE.csproj",
+  "projectFilePath": "C:\\Users\\lcris\\Desktop\\PRUEBA_TECNICA-Cristopher Loza\\PruebaCine_CristopherLoza\\SALA_CINE\\SALA_CINE.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\lcris\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\lcris\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

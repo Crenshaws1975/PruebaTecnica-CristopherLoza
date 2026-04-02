@@ -6617,11 +6617,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\lcris\\source\\repos\\PruebaCine_CristopherLoza\\SALA_CINE\\SALA_CINE.csproj",
+      "projectUniqueName": "C:\\Users\\lcris\\Desktop\\PRUEBA_TECNICA-Cristopher Loza\\PruebaCine_CristopherLoza\\SALA_CINE\\SALA_CINE.csproj",
       "projectName": "SALA_CINE",
-      "projectPath": "C:\\Users\\lcris\\source\\repos\\PruebaCine_CristopherLoza\\SALA_CINE\\SALA_CINE.csproj",
+      "projectPath": "C:\\Users\\lcris\\Desktop\\PRUEBA_TECNICA-Cristopher Loza\\PruebaCine_CristopherLoza\\SALA_CINE\\SALA_CINE.csproj",
       "packagesPath": "C:\\Users\\lcris\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\lcris\\source\\repos\\PruebaCine_CristopherLoza\\SALA_CINE\\obj\\",
+      "outputPath": "C:\\Users\\lcris\\Desktop\\PRUEBA_TECNICA-Cristopher Loza\\PruebaCine_CristopherLoza\\SALA_CINE\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

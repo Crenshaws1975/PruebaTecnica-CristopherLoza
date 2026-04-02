@@ -5,7 +5,7 @@ import { ServPeliculas } from '../../services/serv-peliculas';
 
 @Component({
   selector: 'app-salas',
-  imports: [FormsModule,CommonModule],
+  imports: [FormsModule, CommonModule],
   templateUrl: './salas.html',
   styleUrl: './salas.css',
 })
@@ -21,31 +21,61 @@ export class Salas implements OnInit {
 
   isEdit = false;
 
-  constructor(private servPeliculas:ServPeliculas){}
-    ngOnInit() {
+  constructor(private servPeliculas: ServPeliculas) {}
+
+  ngOnInit() {
     this.cargarSalas();
   }
+
   cargarSalas() {
-    this.servPeliculas.getSalas().subscribe((data)=>{
-      this.salas =data;
+    this.servPeliculas.getSalas().subscribe({
+      next: (response: any) => {
+        if (response?.success) {
+          this.salas = response.data || [];
+          console.log('Salas cargadas correctamente:', this.salas);
+        } else {
+          console.error('Error al cargar salas:', response?.message || 'Respuesta inválida del servidor');
+          this.salas = [];
+        }
+      },
+      error: (err) => {
+        console.error('Error HTTP al cargar salas:', err);
+        this.salas = [];
+      }
     });
   }
+
   guardarSalas() {
-    if(this.isEdit) {
+    if (this.isEdit) {
       this.servPeliculas.actualizarSala(this.ModelSala.id_sala, this.ModelSala).subscribe({
-        next: () => {
-          alert('Sala guardada');
-          this.LimpiarFormulario();
-          this.cargaSalas();
+        next: (response: any) => {
+          if (response?.success) {
+            alert('Sala actualizada correctamente');
+            this.LimpiarFormulario();
+            this.cargarSalas();
+          } else {
+            alert('Error: ' + (response.message || 'No se pudo actualizar'));
+          }
+        },
+        error: (err) => {
+          console.error(err);
+          alert('Error al actualizar la sala');
         }
       });
     } else {
-
       this.servPeliculas.crearSala(this.ModelSala).subscribe({
-        next: () => {
-          alert('Sala creada');
-          this.LimpiarFormulario();
-          this.cargaSalas();
+        next: (response: any) => {
+          if (response?.success) {
+            alert('Sala creada correctamente');
+            this.LimpiarFormulario();
+            this.cargarSalas();
+          } else {
+            alert('Error: ' + (response.message || 'No se pudo crear'));
+          }
+        },
+        error: (err) => {
+          console.error(err);
+          alert('Error al crear la sala');
         }
       });
     }
@@ -57,21 +87,24 @@ export class Salas implements OnInit {
   }
 
   eliminarSala(sala: any) {
-  if (confirm('¿Deseas desactivar esta sala?')) {
-    const data = { ...sala, estado: false };
+    if (confirm('¿Deseas desactivar esta sala?')) {
+      const data = { ...sala, estado: false };
 
-    this.servPeliculas.actualizarSala(sala.id_sala, data)
-      .subscribe(() => {
-        this.cargaSalas();
+      this.servPeliculas.actualizarSala(sala.id_sala, data).subscribe({
+        next: (response: any) => {
+          if (response?.success) {
+            alert('Sala desactivada correctamente');
+            this.cargarSalas();
+          } else {
+            alert('Error al desactivar la sala: ' + (response.message || 'Desconocido'));
+          }
+        },
+        error: (err) => {
+          console.error(err);
+          alert('Error al desactivar la sala');
+        }
       });
-  }
-}
-
-
-  cargaSalas() {
-    this.servPeliculas.getSalas().subscribe((data) => {
-      this.salas = data;
-    });
+    }
   }
 
   LimpiarFormulario() {
@@ -82,9 +115,4 @@ export class Salas implements OnInit {
     };
     this.isEdit = false;
   }
-
-
-
-
-
 }

@@ -16,26 +16,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula_sala_cine"
-                  }
+                  "$ref": "#/components/schemas/pelicula_sala_cineIEnumerableApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula_sala_cine"
-                  }
+                  "$ref": "#/components/schemas/pelicula_sala_cineIEnumerableApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula_sala_cine"
-                  }
+                  "$ref": "#/components/schemas/pelicula_sala_cineIEnumerableApiResponse"
                 }
               }
             }
@@ -71,17 +62,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula_sala_cine"
+                  "$ref": "#/components/schemas/pelicula_sala_cineApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula_sala_cine"
+                  "$ref": "#/components/schemas/pelicula_sala_cineApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula_sala_cine"
+                  "$ref": "#/components/schemas/pelicula_sala_cineApiResponse"
                 }
               }
             }
@@ -111,17 +102,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula_sala_cine"
+                  "$ref": "#/components/schemas/pelicula_sala_cineApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula_sala_cine"
+                  "$ref": "#/components/schemas/pelicula_sala_cineApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula_sala_cine"
+                  "$ref": "#/components/schemas/pelicula_sala_cineApiResponse"
                 }
               }
             }
@@ -164,7 +155,24 @@
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              }
+            }
           }
         }
       },
@@ -185,7 +193,24 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              }
+            }
           }
         }
       }
@@ -201,26 +226,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               }
             }
@@ -256,17 +272,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula"
+                  "$ref": "#/components/schemas/peliculaApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula"
+                  "$ref": "#/components/schemas/peliculaApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula"
+                  "$ref": "#/components/schemas/peliculaApiResponse"
                 }
               }
             }
@@ -296,17 +312,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula"
+                  "$ref": "#/components/schemas/peliculaApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula"
+                  "$ref": "#/components/schemas/peliculaApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/pelicula"
+                  "$ref": "#/components/schemas/peliculaApiResponse"
                 }
               }
             }
@@ -349,7 +365,24 @@
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              }
+            }
           }
         }
       },
@@ -370,7 +403,24 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              }
+            }
           }
         }
       }
@@ -395,26 +445,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               }
             }
@@ -442,26 +483,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/pelicula"
-                  }
+                  "$ref": "#/components/schemas/peliculaIEnumerableApiResponse"
                 }
               }
             }
@@ -485,70 +517,24 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/peliculas/sala-menos3-peliculas": {
-      "get": {
-        "tags": [
-          "peliculas"
-        ],
-        "parameters": [
-          {
-            "name": "nombre",
-            "in": "query",
-            "schema": {
-              "type": "string"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              }
             }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/peliculas/sala-con-3a5-peliculas": {
-      "get": {
-        "tags": [
-          "peliculas"
-        ],
-        "parameters": [
-          {
-            "name": "nombre",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/peliculas/sala-mas5-no-disponible": {
-      "get": {
-        "tags": [
-          "peliculas"
-        ],
-        "parameters": [
-          {
-            "name": "nombre",
-            "in": "query",
-            "schema": {
-              "type": "string"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
           }
         }
       }
@@ -564,26 +550,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/sala_cine"
-                  }
+                  "$ref": "#/components/schemas/sala_cineIEnumerableApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/sala_cine"
-                  }
+                  "$ref": "#/components/schemas/sala_cineIEnumerableApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/sala_cine"
-                  }
+                  "$ref": "#/components/schemas/sala_cineIEnumerableApiResponse"
                 }
               }
             }
@@ -619,17 +596,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/sala_cine"
+                  "$ref": "#/components/schemas/sala_cineApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/sala_cine"
+                  "$ref": "#/components/schemas/sala_cineApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/sala_cine"
+                  "$ref": "#/components/schemas/sala_cineApiResponse"
                 }
               }
             }
@@ -659,17 +636,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/sala_cine"
+                  "$ref": "#/components/schemas/sala_cineApiResponse"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/sala_cine"
+                  "$ref": "#/components/schemas/sala_cineApiResponse"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/sala_cine"
+                  "$ref": "#/components/schemas/sala_cineApiResponse"
                 }
               }
             }
@@ -712,7 +689,24 @@
         },
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              }
+            }
           }
         }
       },
@@ -733,7 +727,24 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ObjectApiResponse"
+                }
+              }
+            }
           }
         }
       }
@@ -741,7 +752,31 @@
   },
   "components": {
     "schemas": {
+      "ObjectApiResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "data": {
+            "nullable": true
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "error": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "pelicula": {
+        "required": [
+          "duracion",
+          "nombre"
+        ],
         "type": "object",
         "properties": {
           "id_pelicula": {
@@ -749,10 +784,13 @@
             "format": "int32"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "maxLength": 150,
+            "minLength": 1,
+            "type": "string"
           },
           "duracion": {
+            "maximum": 500,
+            "minimum": 1,
             "type": "integer",
             "format": "int32"
           },
@@ -769,7 +807,57 @@
         },
         "additionalProperties": false
       },
+      "peliculaApiResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "data": {
+            "$ref": "#/components/schemas/pelicula"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "error": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "peliculaIEnumerableApiResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/pelicula"
+            },
+            "nullable": true
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "error": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "pelicula_sala_cine": {
+        "required": [
+          "fecha_fin",
+          "fecha_publicacion",
+          "id_pelicula",
+          "id_sala"
+        ],
         "type": "object",
         "properties": {
           "id_pelicula_sala": {
@@ -798,7 +886,54 @@
         },
         "additionalProperties": false
       },
+      "pelicula_sala_cineApiResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "data": {
+            "$ref": "#/components/schemas/pelicula_sala_cine"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "error": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "pelicula_sala_cineIEnumerableApiResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/pelicula_sala_cine"
+            },
+            "nullable": true
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "error": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "sala_cine": {
+        "required": [
+          "nombre"
+        ],
         "type": "object",
         "properties": {
           "id_sala": {
@@ -806,8 +941,9 @@
             "format": "int32"
           },
           "nombre": {
-            "type": "string",
-            "nullable": true
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string"
           },
           "estado": {
             "type": "boolean"
@@ -817,6 +953,50 @@
             "items": {
               "$ref": "#/components/schemas/pelicula_sala_cine"
             },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "sala_cineApiResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "data": {
+            "$ref": "#/components/schemas/sala_cine"
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "error": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "sala_cineIEnumerableApiResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean"
+          },
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/sala_cine"
+            },
+            "nullable": true
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "error": {
+            "type": "string",
             "nullable": true
           }
         },

@@ -1,13 +1,9 @@
-/* =============================================
-   CSS PARA CRUD DE PELÍCULAS - Estilo Claro Armonioso
-   ============================================= */
 
 .container {
   max-width: 1100px;
   padding-top: 2rem;
 }
 
-/* Títulos principales */
 h3 {
   color: #212529;
   font-weight: 700;
@@ -17,7 +13,6 @@ h3 {
   display: inline-block;
 }
 
-/* ==================== FORMULARIO ==================== */
 form {
   background: #ffffff;
   padding: 2rem;
@@ -46,7 +41,6 @@ form {
   box-shadow: 0 0 0 0.3rem rgba(13, 110, 253, 0.15);
 }
 
-/* Botones del formulario */
 .btn-success {
   background: linear-gradient(135deg, #198754, #146c43);
   border: none;
@@ -67,7 +61,6 @@ form {
   font-weight: 500;
 }
 
-/* ==================== TABLA ==================== */
 .table {
   background: white;
   border-radius: 16px;
@@ -96,7 +89,6 @@ form {
   color: #495057;
 }
 
-/* Botones de acciones */
 .btn-sm {
   padding: 6px 14px;
   border-radius: 8px;
@@ -124,7 +116,6 @@ form {
   transform: translateY(-1px);
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   form {
     padding: 1.5rem;

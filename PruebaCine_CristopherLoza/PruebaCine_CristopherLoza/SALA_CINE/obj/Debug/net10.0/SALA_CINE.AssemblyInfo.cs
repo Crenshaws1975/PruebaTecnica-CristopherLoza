@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SALA_CINE")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bca9dc2dbc99dddb8bb0a370f63a4cc543b2b27d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SALA_CINE")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SALA_CINE")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

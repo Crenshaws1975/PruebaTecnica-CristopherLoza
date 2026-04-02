@@ -9,7 +9,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula_sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula_sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -28,14 +28,14 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "pelicula_sala_cine",
+        "Name": "entity",
         "Type": "SALA_CINE.Model.pelicula_sala_cine",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "SALA_CINE.Model.pelicula_sala_cine",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[SALA_CINE.Model.pelicula_sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -61,7 +61,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SALA_CINE.Model.pelicula_sala_cine",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[SALA_CINE.Model.pelicula_sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -85,12 +85,22 @@
         "IsRequired": true
       },
       {
-        "Name": "pelicula_sala_cine",
+        "Name": "entity",
         "Type": "SALA_CINE.Model.pelicula_sala_cine",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "SALA_CINE.Controllers.pelicula_sala_cineController",
@@ -106,7 +116,17 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "SALA_CINE.Controllers.peliculasController",
@@ -118,7 +138,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -144,7 +164,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SALA_CINE.Model.pelicula",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -170,7 +190,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SALA_CINE.Model.pelicula",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -199,7 +219,17 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "SALA_CINE.Controllers.peliculasController",
@@ -215,7 +245,17 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "SALA_CINE.Controllers.peliculasController",
@@ -233,7 +273,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -259,7 +299,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.pelicula, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -283,55 +323,17 @@
         "IsRequired": false
       }
     ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "SALA_CINE.Controllers.peliculasController",
-    "Method": "SalaConPeliculas",
-    "RelativePath": "api/peliculas/sala-con-3a5-peliculas",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
+    "ReturnTypes": [
       {
-        "Name": "nombre",
-        "Type": "System.String",
-        "IsRequired": false
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
       }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "SALA_CINE.Controllers.peliculasController",
-    "Method": "SalaNoDisponible",
-    "RelativePath": "api/peliculas/sala-mas5-no-disponible",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "nombre",
-        "Type": "System.String",
-        "IsRequired": false
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "SALA_CINE.Controllers.peliculasController",
-    "Method": "SalaDisponible",
-    "RelativePath": "api/peliculas/sala-menos3-peliculas",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "nombre",
-        "Type": "System.String",
-        "IsRequired": false
-      }
-    ],
-    "ReturnTypes": []
+    ]
   },
   {
     "ContainingType": "SALA_CINE.Controllers.sala_cineController",
@@ -343,7 +345,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Collections.Generic.IEnumerable\u00601[[SALA_CINE.Model.sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -362,14 +364,14 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "sala_cine",
+        "Name": "sala",
         "Type": "SALA_CINE.Model.sala_cine",
         "IsRequired": true
       }
     ],
     "ReturnTypes": [
       {
-        "Type": "SALA_CINE.Model.sala_cine",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[SALA_CINE.Model.sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -395,7 +397,7 @@
     ],
     "ReturnTypes": [
       {
-        "Type": "SALA_CINE.Model.sala_cine",
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[SALA_CINE.Model.sala_cine, SALA_CINE, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -419,12 +421,22 @@
         "IsRequired": true
       },
       {
-        "Name": "sala_cine",
+        "Name": "sala",
         "Type": "SALA_CINE.Model.sala_cine",
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "SALA_CINE.Controllers.sala_cineController",
@@ -440,6 +452,16 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "SALA_CINE.DTOs.ApiResponse\u00601[[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   }
 ]

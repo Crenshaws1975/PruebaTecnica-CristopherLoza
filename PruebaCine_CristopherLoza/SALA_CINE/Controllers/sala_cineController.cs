@@ -1,12 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using SALA_CINE.Contexts;
+﻿using Microsoft.AspNetCore.Mvc;
+using SALA_CINE.DTOs;
 using SALA_CINE.Model;
+using SALA_CINE.Services;
+using System.Threading.Tasks;
 
 namespace SALA_CINE.Controllers
 {
@@ -14,95 +10,57 @@ namespace SALA_CINE.Controllers
     [ApiController]
     public class sala_cineController : ControllerBase
     {
-        private readonly PeliculaContext _context;
+        private readonly ISalaCineService _salaService;
 
-        public sala_cineController(PeliculaContext context)
+        public sala_cineController(ISalaCineService salaService)
         {
-            _context = context;
+            _salaService = salaService;
         }
 
         // GET: api/sala_cine
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<sala_cine>>> Getsala_cines()
+        public async Task<ActionResult<ApiResponse<IEnumerable<sala_cine>>>> Getsala_cines()
         {
-            return await _context.sala_cines.ToListAsync();
+            var salas = await _salaService.GetAllAsync();
+            return Ok(ApiResponse<IEnumerable<sala_cine>>.SuccessResponse(salas, "Lista de salas obtenida correctamente"));
         }
 
         // GET: api/sala_cine/5
         [HttpGet("{id}")]
-        public async Task<ActionResult<sala_cine>> Getsala_cine(int id)
+        public async Task<ActionResult<ApiResponse<sala_cine>>> Getsala_cine(int id)
         {
-            var sala_cine = await _context.sala_cines.FindAsync(id);
-
-            if (sala_cine == null)
-            {
-                return NotFound();
-            }
-
-            return sala_cine;
+            var sala = await _salaService.GetByIdAsync(id);
+            return sala == null
+                ? NotFound(ApiResponse<sala_cine>.ErrorResponse("Sala no encontrada"))
+                : Ok(ApiResponse<sala_cine>.SuccessResponse(sala));
         }
 
         // PUT: api/sala_cine/5
-        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPut("{id}")]
-        public async Task<IActionResult> Putsala_cine(int id, sala_cine sala_cine)
+        public async Task<ActionResult<ApiResponse<object>>> Putsala_cine(int id, sala_cine sala)
         {
-            if (id != sala_cine.id_sala)
-            {
-                return BadRequest();
-            }
+            if (id != sala.id_sala)
+                return BadRequest(ApiResponse<object>.ErrorResponse("El ID no coincide"));
 
-            _context.Entry(sala_cine).State = EntityState.Modified;
-
-            try
-            {
-                await _context.SaveChangesAsync();
-            }
-            catch (DbUpdateConcurrencyException)
-            {
-                if (!sala_cineExists(id))
-                {
-                    return NotFound();
-                }
-                else
-                {
-                    throw;
-                }
-            }
-
-            return NoContent();
+            await _salaService.UpdateAsync(sala);
+            return Ok(ApiResponse<object>.SuccessResponse(null, "Sala actualizada correctamente"));
         }
 
         // POST: api/sala_cine
-        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPost]
-        public async Task<ActionResult<sala_cine>> Postsala_cine(sala_cine sala_cine)
+        public async Task<ActionResult<ApiResponse<sala_cine>>> Postsala_cine(sala_cine sala)
         {
-            _context.sala_cines.Add(sala_cine);
-            await _context.SaveChangesAsync();
-
-            return CreatedAtAction("Getsala_cine", new { id = sala_cine.id_sala }, sala_cine);
+            await _salaService.AddAsync(sala);
+            return CreatedAtAction(nameof(Getsala_cine), new { id = sala.id_sala },
+                ApiResponse<sala_cine>.SuccessResponse(sala, "Sala creada correctamente"));
         }
 
         // DELETE: api/sala_cine/5
         [HttpDelete("{id}")]
-        public async Task<IActionResult> Deletesala_cine(int id)
+        public async Task<ActionResult<ApiResponse<object>>> Deletesala_cine(int id)
         {
-            var sala_cine = await _context.sala_cines.FindAsync(id);
-            if (sala_cine == null)
-            {
-                return NotFound();
-            }
-
-            _context.sala_cines.Remove(sala_cine);
-            await _context.SaveChangesAsync();
-
-            return NoContent();
-        }
-
-        private bool sala_cineExists(int id)
-        {
-            return _context.sala_cines.Any(e => e.id_sala == id);
+            await _salaService.DeleteAsync(id);
+            return Ok(ApiResponse<object>.SuccessResponse(null, "Sala eliminada correctamente"));
         }
     }
 }

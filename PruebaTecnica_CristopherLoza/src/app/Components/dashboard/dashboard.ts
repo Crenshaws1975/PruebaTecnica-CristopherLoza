@@ -1,7 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { Navbar } from '../../Shared/navbar/navbar';
 import { ServPeliculas } from '../../services/serv-peliculas';
-
 
 @Component({
   selector: 'app-dashboard',
@@ -15,8 +13,7 @@ export class Dashboard implements OnInit {
   SalasDisponibles: number = 0;
   TotalPeliculas: number = 0;
 
-  constructor(private ServPeliculas:ServPeliculas){}
-
+  constructor(private ServPeliculas: ServPeliculas) {}
 
   ngOnInit(): void {
     this.cargarContadores();
@@ -25,24 +22,44 @@ export class Dashboard implements OnInit {
   cargarContadores() {
     this.ServPeliculas.getSalas().subscribe({
       next: (response: any) => {
-        const salas = response.$values ?? response;
+        if (response?.success) {
+          const salas = response.data || [];
 
-        this.SalasTotales = salas.length;
-        this.SalasDisponibles = salas.filter(
-          (s: any) => s.estado === true || s.estado === 1
-        ).length;
+          this.SalasTotales = salas.length;
+          this.SalasDisponibles = salas.filter(
+            (s: any) => s.estado === true || s.estado === 1
+          ).length;
+
+          console.log('Salas cargadas en dashboard:', salas);
+        } else {
+          console.error('Error al cargar salas:', response?.message || 'Respuesta inválida');
+          this.SalasTotales = 0;
+          this.SalasDisponibles = 0;
+        }
       },
-      error: (err) => console.error('Error al cargar salas', err)
+      error: (err) => {
+        console.error('Error HTTP al cargar salas:', err);
+        this.SalasTotales = 0;
+        this.SalasDisponibles = 0;
+      }
     });
+
 
     this.ServPeliculas.getPeliculas().subscribe({
       next: (response: any) => {
-        const peliculas = response.$values ?? response;
-        this.TotalPeliculas = peliculas.length;
+        if (response?.success) {
+          const peliculas = response.data || [];
+          this.TotalPeliculas = peliculas.length;
+          console.log('Películas cargadas en dashboard:', peliculas);
+        } else {
+          console.error('Error al cargar películas:', response?.message || 'Respuesta inválida');
+          this.TotalPeliculas = 0;
+        }
       },
-      error: (err) => console.error('Error al cargar películas', err)
+      error: (err) => {
+        console.error('Error HTTP al cargar películas:', err);
+        this.TotalPeliculas = 0;
+      }
     });
-
-
   }
 }
